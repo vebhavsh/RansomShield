@@ -1,0 +1,15 @@
+/home/vaibhav/.gemini/antigravity/scratch/RansomShield/src/main/java/com/ransomshield/App.java
+/home/vaibhav/.gemini/antigravity/scratch/RansomShield/src/main/java/com/ransomshield/core/FileWatcher.java
+/home/vaibhav/.gemini/antigravity/scratch/RansomShield/src/main/java/com/ransomshield/core/SecurityObserver.java
+/home/vaibhav/.gemini/antigravity/scratch/RansomShield/src/main/java/com/ransomshield/core/package-info.java
+/home/vaibhav/.gemini/antigravity/scratch/RansomShield/src/main/java/com/ransomshield/monitor/DecoyFile.java
+/home/vaibhav/.gemini/antigravity/scratch/RansomShield/src/main/java/com/ransomshield/monitor/FileMonitor.java
+/home/vaibhav/.gemini/antigravity/scratch/RansomShield/src/main/java/com/ransomshield/monitor/Monitorable.java
+/home/vaibhav/.gemini/antigravity/scratch/RansomShield/src/main/java/com/ransomshield/monitor/package-info.java
+/home/vaibhav/.gemini/antigravity/scratch/RansomShield/src/main/java/com/ransomshield/security/AlertManager.java
+/home/vaibhav/.gemini/antigravity/scratch/RansomShield/src/main/java/com/ransomshield/security/SecurityBreachException.java
+/home/vaibhav/.gemini/antigravity/scratch/RansomShield/src/main/java/com/ransomshield/security/ThreatAnalyzer.java
+/home/vaibhav/.gemini/antigravity/scratch/RansomShield/src/main/java/com/ransomshield/security/package-info.java
+/home/vaibhav/.gemini/antigravity/scratch/RansomShield/src/main/java/com/ransomshield/ui/DashboardFrame.java
+/home/vaibhav/.gemini/antigravity/scratch/RansomShield/src/main/java/com/ransomshield/ui/StatusPanel.java
+/home/vaibhav/.gemini/antigravity/scratch/RansomShield/src/main/java/com/ransomshield/ui/package-info.java
